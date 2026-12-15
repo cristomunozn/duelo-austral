@@ -1,0 +1,49 @@
+{
+	"_ayuda": [
+		"Para agregar un personaje: copia un bloque { ... } de la lista, pégalo al final (separado por una coma) y cambia sus datos.",
+		"id: único, en minúsculas y con _ (ej: el_trauco). La imagen se busca sola en arte/cartas/<id>.png, .jpg o .webp.",
+		"categoria: mito | historico | popular    rareza: comun | rara | epica | legendaria",
+		"costo: 1 a 6    poder: 0 a 30    habilidad + valor: ver la lista en COMO_AGREGAR_CARTAS.md (usa \"ninguna\" para una carta sin habilidad).",
+		"Opcionales: frase (texto de ambientación), imagen (otra ruta), texto (reemplaza el texto automático de la habilidad)."
+	],
+	"cartas": [
+		{"id": "tue_tue", "nombre": "Tue Tue", "categoria": "mito", "rareza": "comun", "costo": 1, "poder": 1, "habilidad": "debilitar_rivales_aqui", "valor": 1, "frase": "Si lo escuchas cantar de noche, mejor no le respondas."},
+		{"id": "chonchon", "nombre": "Chonchón", "categoria": "mito", "rareza": "comun", "costo": 2, "poder": 2, "habilidad": "debilitar_rival_mas_fuerte", "valor": 2, "frase": "Una cabeza que vuela con sus orejas: tue, tue, tue."},
+		{"id": "caballo_marino", "nombre": "Caballo Marino", "categoria": "mito", "rareza": "comun", "costo": 2, "poder": 2, "habilidad": "robar", "valor": 1, "frase": "Lleva a los brujos de Chiloé por el mar, sin que se mojen."},
+		{"id": "camahueto", "nombre": "Camahueto", "categoria": "mito", "rareza": "comun", "costo": 3, "poder": 3, "habilidad": "crecer_si_sola", "valor": 3, "frase": "Un ternero de un solo cuerno que nace en los ríos y corre hacia el mar."},
+		{"id": "trauco", "nombre": "Trauco", "categoria": "mito", "rareza": "rara", "costo": 2, "poder": 1, "habilidad": "crecer_por_rival", "valor": 2, "frase": "Pequeño, con un hacha de piedra. Nadie lo ve venir."},
+		{"id": "pincoya", "nombre": "Pincoya", "categoria": "mito", "rareza": "rara", "costo": 3, "poder": 3, "habilidad": "aura_aliados_aqui", "valor": 1, "frase": "Si baila mirando al mar, habrá abundancia de mariscos."},
+		{"id": "fiura", "nombre": "Fiura", "categoria": "mito", "rareza": "rara", "costo": 2, "poder": 1, "habilidad": "aura_rivales_aqui", "valor": 1, "frase": "Su aliento deja torcido a cualquiera que se le acerque."},
+		{"id": "basilisco", "nombre": "Basilisco Chilote", "categoria": "mito", "rareza": "rara", "costo": 4, "poder": 4, "habilidad": "debilitar_rivales_aqui", "valor": 1, "frase": "Nace de un huevo de gallo y seca a todos los de la casa."},
+		{"id": "invunche", "nombre": "Invunche", "categoria": "mito", "rareza": "epica", "costo": 4, "poder": 2, "habilidad": "crecer_cada_turno", "valor": 2, "frase": "Guardián de la cueva de los brujos. Cada noche, más fuerte."},
+		{"id": "calchona", "nombre": "Calchona", "categoria": "mito", "rareza": "epica", "costo": 3, "poder": 2, "habilidad": "potenciar_categoria", "valor": 2, "frase": "Perdió su ungüento y quedó convertida en oveja negra para siempre."},
+		{"id": "millalobo", "nombre": "Millalobo", "categoria": "mito", "rareza": "legendaria", "costo": 5, "poder": 5, "habilidad": "aura_categoria", "valor": 1, "frase": "Rey del mar chilote, mitad hombre y mitad lobo marino."},
+		{"id": "caleuche", "nombre": "Caleuche", "categoria": "mito", "rareza": "legendaria", "costo": 6, "poder": 10, "habilidad": "potenciar_aliados_aqui", "valor": 2, "frase": "El barco fantasma: se escucha la fiesta, pero nunca se alcanza."},
+
+		{"id": "janequeo", "nombre": "Janequeo", "categoria": "historico", "rareza": "comun", "costo": 1, "poder": 1, "habilidad": "crecer_si_perdiendo", "valor": 2, "frase": "Lonko pehuenche que encabezó la resistencia tras la muerte de su esposo."},
+		{"id": "galvarino", "nombre": "Galvarino", "categoria": "historico", "rareza": "comun", "costo": 2, "poder": 2, "habilidad": "crecer_por_rival", "valor": 1, "frase": "Aun herido, volvió a la batalla junto a su pueblo."},
+		{"id": "manuel_rodriguez", "nombre": "Manuel Rodríguez", "categoria": "historico", "rareza": "comun", "costo": 2, "poder": 1, "habilidad": "energia_extra", "valor": 1, "frase": "Guerrillero y maestro del disfraz. Nunca se sabía dónde iba a aparecer."},
+		{"id": "paula_jaraquemada", "nombre": "Paula Jaraquemada", "categoria": "historico", "rareza": "comun", "costo": 3, "poder": 5, "habilidad": "ninguna", "valor": 0, "frase": "Le negó las llaves de su hacienda a las tropas realistas."},
+		{"id": "javiera_carrera", "nombre": "Javiera Carrera", "categoria": "historico", "rareza": "rara", "costo": 3, "poder": 3, "habilidad": "potenciar_aliados_aqui", "valor": 1, "frase": "Se le atribuye haber cosido una de las primeras banderas de Chile."},
+		{"id": "jose_miguel_carrera", "nombre": "José Miguel Carrera", "categoria": "historico", "rareza": "rara", "costo": 3, "poder": 3, "habilidad": "potenciar_aliados_otras", "valor": 1, "frase": "Trajo la primera imprenta e impulsó el primer periódico del país."},
+		{"id": "arturo_prat", "nombre": "Arturo Prat", "categoria": "historico", "rareza": "rara", "costo": 3, "poder": 3, "habilidad": "crecer_si_perdiendo", "valor": 4, "frase": "«Muchachos: la contienda es desigual.»"},
+		{"id": "gabriela_mistral", "nombre": "Gabriela Mistral", "categoria": "historico", "rareza": "rara", "costo": 2, "poder": 1, "habilidad": "robar", "valor": 2, "frase": "Profesora y poeta. Primer Premio Nobel de Literatura de América Latina."},
+		{"id": "violeta_parra", "nombre": "Violeta Parra", "categoria": "historico", "rareza": "epica", "costo": 4, "poder": 3, "habilidad": "aura_aliados_aqui", "valor": 2, "frase": "Recorrió Chile recopilando el canto de su gente."},
+		{"id": "caupolican", "nombre": "Caupolicán", "categoria": "historico", "rareza": "epica", "costo": 4, "poder": 3, "habilidad": "crecer_por_aliado", "valor": 2, "frase": "Según la tradición, fue elegido toqui tras cargar un tronco durante días."},
+		{"id": "lautaro", "nombre": "Lautaro", "categoria": "historico", "rareza": "legendaria", "costo": 5, "poder": 5, "habilidad": "debilitar_rivales_aqui", "valor": 2, "frase": "Estratega mapuche que conocía por dentro las tácticas del enemigo."},
+		{"id": "bernardo_ohiggins", "nombre": "Bernardo O'Higgins", "categoria": "historico", "rareza": "legendaria", "costo": 6, "poder": 6, "habilidad": "potenciar_aliados_otras", "valor": 2, "frase": "«Vivir con honor o morir con gloria.»"},
+
+		{"id": "el_lolo", "nombre": "El Lolo", "categoria": "popular", "rareza": "comun", "costo": 1, "poder": 2, "habilidad": "ninguna", "valor": 0, "frase": "Audífonos puestos, polerón con gorro y cero apuro."},
+		{"id": "organillero", "nombre": "El Organillero", "categoria": "popular", "rareza": "comun", "costo": 2, "poder": 2, "habilidad": "potenciar_aliados_aqui", "valor": 1, "frase": "Con su loro y su organillo, la plaza se llena."},
+		{"id": "tia_del_completo", "nombre": "La Tía del Completo", "categoria": "popular", "rareza": "comun", "costo": 2, "poder": 2, "habilidad": "robar", "valor": 1, "frase": "¿Italiano o dinámico? Con harta palta, mijo."},
+		{"id": "micrero", "nombre": "El Micrero", "categoria": "popular", "rareza": "comun", "costo": 3, "poder": 3, "habilidad": "crecer_por_aliado", "valor": 1, "frase": "«¡Pasen pa' atrás, que hay espacio!»"},
+		{"id": "payador", "nombre": "El Payador", "categoria": "popular", "rareza": "rara", "costo": 3, "poder": 2, "habilidad": "crecer_por_rival", "valor": 2, "frase": "Si lo desafías a un contrapunto, te responde en verso."},
+		{"id": "maestro_chasquilla", "nombre": "El Maestro Chasquilla", "categoria": "popular", "rareza": "rara", "costo": 2, "poder": 1, "habilidad": "energia_extra", "valor": 2, "frase": "Arregla de todo con un alambre y cinta aislante."},
+		{"id": "cuequera", "nombre": "La Cuequera", "categoria": "popular", "rareza": "rara", "costo": 3, "poder": 3, "habilidad": "potenciar_categoria", "valor": 1, "frase": "Pañuelo en alto y zapateo firme para el Dieciocho."},
+		{"id": "bombero", "nombre": "El Bombero Voluntario", "categoria": "popular", "rareza": "rara", "costo": 4, "poder": 5, "habilidad": "crecer_si_perdiendo", "valor": 3, "frase": "Llega primero cuando la cosa se pone difícil. Y no cobra."},
+		{"id": "abuelo_de_la_once", "nombre": "El Abuelo de la Once", "categoria": "popular", "rareza": "epica", "costo": 3, "poder": 2, "habilidad": "fuerte_si_lleno", "valor": 6, "frase": "Pan amasado, té y la mesa llena: así se arma la once."},
+		{"id": "minero", "nombre": "El Minero del Cobre", "categoria": "popular", "rareza": "epica", "costo": 5, "poder": 5, "habilidad": "crecer_si_sola", "valor": 4, "frase": "Trabaja donde nadie más se atreve a bajar."},
+		{"id": "huaso", "nombre": "El Huaso", "categoria": "popular", "rareza": "legendaria", "costo": 5, "poder": 4, "habilidad": "potenciar_todos_aliados", "valor": 1, "frase": "Chupalla, manta y espuelas: no hay rodeo sin él."},
+		{"id": "hinchada", "nombre": "La Hinchada de la Roja", "categoria": "popular", "rareza": "legendaria", "costo": 6, "poder": 5, "habilidad": "aura_todos_aliados", "valor": 1, "frase": "¡Chi-chi-chi, le-le-le!"}
+	]
+}

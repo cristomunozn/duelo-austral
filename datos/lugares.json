@@ -1,0 +1,24 @@
+{
+	"_ayuda": [
+		"Cada partida usa 3 lugares al azar como zonas. Para agregar uno, copia un bloque y cambia sus datos.",
+		"efecto + valor: ver la lista en COMO_AGREGAR_CARTAS.md. El efecto bono_categoria también necesita \"categoria\".",
+		"La imagen (opcional) se busca en arte/lugares/<id>.png, .jpg o .webp."
+	],
+	"lugares": [
+		{"id": "chiloe", "nombre": "Chiloé", "efecto": "bono_categoria", "categoria": "mito", "valor": 2},
+		{"id": "biobio", "nombre": "Río Biobío", "efecto": "bono_categoria", "categoria": "historico", "valor": 2},
+		{"id": "santiago", "nombre": "Santiago Centro", "efecto": "bono_categoria", "categoria": "popular", "valor": 2},
+		{"id": "atacama", "nombre": "Desierto de Atacama", "efecto": "al_jugar_modificar", "valor": -1},
+		{"id": "valparaiso", "nombre": "Valparaíso", "efecto": "al_jugar_robar", "valor": 1},
+		{"id": "rapa_nui", "nombre": "Rapa Nui", "efecto": "capacidad", "valor": 2},
+		{"id": "antartica", "nombre": "Antártica Chilena", "efecto": "cierra_tras_turno", "valor": 4},
+		{"id": "valle_elqui", "nombre": "Valle del Elqui", "efecto": "doble_revelar", "valor": 0},
+		{"id": "villarrica", "nombre": "Volcán Villarrica", "efecto": "fin_turno_poder", "valor": -1},
+		{"id": "torres_paine", "nombre": "Torres del Paine", "efecto": "bono_costo_alto", "valor": 3},
+		{"id": "la_vega", "nombre": "La Vega Central", "efecto": "al_revelar_todos_roban", "valor": 1},
+		{"id": "el_teniente", "nombre": "Mina El Teniente", "efecto": "energia_por_zona", "valor": 1},
+		{"id": "caleta", "nombre": "Caleta de Pescadores", "efecto": "bono_costo_bajo", "valor": 2},
+		{"id": "plaza_armas", "nombre": "Plaza de Armas", "efecto": "ninguno", "valor": 0},
+		{"id": "llanquihue", "nombre": "Lago Llanquihue", "efecto": "fin_turno_poder", "valor": 1}
+	]
+}

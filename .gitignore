@@ -1,0 +1,13 @@
+# Godot
+.godot/
+/android/
+build/
+*.tmp
+export_credentials.cfg
+
+# Firmas de Android (nunca al repositorio)
+*.keystore
+*.jks
+
+.DS_Store
+.vscode/
