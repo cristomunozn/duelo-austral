@@ -7,4 +7,4 @@ arte/lugares/chiloe.jpg
 arte/lugares/valparaiso.png
 ```
 
-Recomendado: horizontal, 800 × 600 px.
+Recomendado: cuadrada, 800 × 800 px, sin personas ni texto y con el centro despejado (se ve detrás del nombre y el efecto del lugar). Prompts listos en `PROMPTS.md`.
