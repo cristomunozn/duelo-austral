@@ -14,8 +14,8 @@ config/name="Duelo Austral"
 config/description="Juego de cartas con leyendas, próceres y personajes populares de Chile."
 config/version="0.1.0"
 run/main_scene="res://escenas/principal.tscn"
-config/features=PackedStringArray("4.7", "GL Compatibility")
 config/quit_on_go_back=false
+config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
 [autoload]
