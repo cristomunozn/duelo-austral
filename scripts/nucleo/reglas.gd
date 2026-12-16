@@ -23,9 +23,9 @@ const LUCAS_INICIALES := 300
 ## cada rareza por carta; "minimo_ultima": rareza mínima de la última carta.
 const SOBRES := {
 	"leyendas": {"nombre": "Sobre de Leyendas", "precio": 100, "cartas": 4, "minimo_ultima": "rara",
-		"probabilidad": {"comun": 60, "rara": 28, "epica": 9, "legendaria": 3}},
+		"probabilidad": {"comun": 65, "rara": 26, "epica": 7, "legendaria": 2}},
 	"dorado": {"nombre": "Sobre Dorado", "precio": 250, "cartas": 5, "minimo_ultima": "epica",
-		"probabilidad": {"comun": 45, "rara": 33, "epica": 16, "legendaria": 6}},
+		"probabilidad": {"comun": 52, "rara": 32, "epica": 12, "legendaria": 4}},
 }
 const SOBRE_BASICO := "leyendas"
 ## Lucas que devuelve una carta repetida.
