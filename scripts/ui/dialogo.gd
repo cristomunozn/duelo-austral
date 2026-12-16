@@ -6,6 +6,7 @@ extends Control
 ## botones: lista de [texto, Callable o null, principal: bool].
 static func mostrar(padre: Control, titulo: String, mensaje: String, botones: Array) -> Dialogo:
 	var d := Dialogo.new()
+	d.z_index = Estilo.Z_VENTANAS
 	padre.add_child(d)
 	d.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	d.mouse_filter = Control.MOUSE_FILTER_STOP

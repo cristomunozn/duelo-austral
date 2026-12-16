@@ -7,6 +7,7 @@ signal cerrado
 
 static func mostrar(padre: Control, def: CartaDef, poder := -999, nota := "") -> CartaDetalle:
 	var d := CartaDetalle.new()
+	d.z_index = Estilo.Z_VENTANAS   # sobre cartas que se elevan al animarse
 	padre.add_child(d)
 	d.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	d._construir(def, poder, nota)

@@ -21,6 +21,10 @@ const COLOR_RAREZA := {
 	"epica": Color("b26cff"),
 	"legendaria": Color("ffc94d"),
 }
+## Capa de dibujo de las ventanas (detalle de carta, diálogos): por encima de
+## cualquier carta que se eleve con z_index durante una animación.
+const Z_VENTANAS := 100
+
 ## [color claro, color oscuro] del fondo de cada categoría.
 const COLOR_CATEGORIA := {
 	"mito": [Color("2a8a8f"), Color("0d2f3a")],
