@@ -26,6 +26,7 @@ Juego de cartas coleccionables para móvil con **leyendas, próceres y personaje
 - **18 habilidades** (al revelar, constantes y de fin de turno) y **15 lugares** con 12 efectos distintos.
 - Rival con **IA** que prueba combinaciones de cartas y zonas simulando la jugada.
 - Colección, editor de mazo de 12 cartas, tienda de sobres y progreso guardado en el dispositivo.
+- **Música y efectos de sonido originales**, sintetizados con `herramientas/generar_sonidos.py` (sin archivos de terceros). Se pueden apagar en Opciones.
 
 ## Agregar personajes
 
@@ -38,10 +39,11 @@ Guía completa, plantilla y lista de habilidades: **[COMO_AGREGAR_CARTAS.md](COM
 ```
 datos/            Cartas y lugares (JSON editable)
 arte/             Ilustraciones de cartas y lugares
+sonidos/          Música y efectos (generados por herramientas/generar_sonidos.py)
 scripts/nucleo/   Reglas del juego, sin interfaz: partida, IA, catálogo, sobres, progreso
 scripts/ui/       Pantallas y componentes (la carta se dibuja con _draw y escala a cualquier tamaño)
 tests/            Tests de reglas, datos, economía y partidas simuladas
-herramientas/     Simulador de balance e instalación de Godot para la CI
+herramientas/     Simulador de balance, generador de sonidos e instalación de Godot para la CI
 ```
 
 La lógica del juego (`scripts/nucleo/`) no depende de nodos ni de la interfaz: una partida es un objeto que se puede copiar, simular y probar. La IA usa esas copias para evaluar cada jugada posible, y los tests juegan partidas completas sin abrir ventanas.

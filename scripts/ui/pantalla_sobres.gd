@@ -12,6 +12,7 @@ var _tipo := Reglas.SOBRE_BASICO
 ## Animación del sobre en curso (se puede saltar tocando la pantalla).
 var _intro: Control
 var _intro_tween: Tween
+var _sonido_sacudir: AudioStreamPlayer
 var _celdas: Array = []          # [{"vista", "etiqueta", "marco", "r"}]
 var _titulo_apertura: Label
 
@@ -216,6 +217,7 @@ func _animar_sobre(tipo: String, mejor: String) -> void:
 	_intro_tween = t
 	t.tween_property(fondo, "color:a", 0.6, 0.25)
 	t.parallel().tween_property(sobre, "escala", 1.0, 0.4).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+	t.tween_callback(func() -> void: _sonido_sacudir = Sonido.tocar("sobre_sacudir"))
 	t.tween_method(func(p: float) -> void:
 		var fuerza := p * p * sacudida
 		sobre.giro = sin(p * 46.0) * 0.05 * fuerza
@@ -224,6 +226,7 @@ func _animar_sobre(tipo: String, mejor: String) -> void:
 	t.tween_callback(func() -> void:
 		sobre.giro = 0.0
 		sobre.desplazamiento = Vector2.ZERO)
+	t.tween_callback(func() -> void: Sonido.tocar("sobre_rasgar"))
 	t.tween_property(sobre, "rasgado", 1.0, 0.4).set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_CUBIC)
 	t.parallel().tween_property(destello, "color:a", 0.85, 0.07)
 	t.parallel().tween_property(destello, "color:a", 0.0, 0.4).set_delay(0.07)
@@ -238,6 +241,10 @@ func _terminar_intro() -> void:
 		return
 	if _intro_tween:
 		_intro_tween.kill()
+	# Si se saltó la animación, que no siga sonando el sobre.
+	if is_instance_valid(_sonido_sacudir) and _sonido_sacudir.playing \
+			and _sonido_sacudir.stream and _sonido_sacudir.stream.resource_path.ends_with("sobre_sacudir.wav"):
+		_sonido_sacudir.stop()
 	_intro.queue_free()
 	_intro = null
 	_repartir()
@@ -255,6 +262,7 @@ func _repartir() -> void:
 		var t := v.create_tween().set_parallel()
 		var espera := i * 0.09
 		t.tween_property(v, "modulate:a", 1.0, 0.12).set_delay(espera)
+		t.tween_callback(func() -> void: Sonido.tocar("carta_voltear", -9.0, 1.3 + i * 0.04)).set_delay(espera)
 		t.tween_property(v, "position", Vector2.ZERO, 0.45).set_delay(espera).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
 		t.tween_property(v, "scale", Vector2.ONE, 0.45).set_delay(espera).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 		t.tween_property(v, "rotation", 0.0, 0.45).set_delay(espera).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
@@ -292,7 +300,9 @@ func _dar_vuelta(datos: Dictionary) -> void:
 	t.tween_callback(func() -> void:
 		v.boca_abajo = false
 		v.queue_redraw()
+		Sonido.tocar("carta_voltear", 0.0, randf_range(0.92, 1.08))
 		if especial:
+			Sonido.tocar("carta_" + def.rareza)
 			_rayos(datos["marco"], def.rareza))
 	t.tween_property(v, "scale:x", 1.0, 0.16).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 	if especial:

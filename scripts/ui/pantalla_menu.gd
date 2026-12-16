@@ -119,6 +119,12 @@ func _como_jugar() -> void:
 
 func _opciones() -> void:
 	Dialogo.mostrar(self, "Opciones", "Versión %s" % ProjectSettings.get_setting("application/config/version"), [
+		["Música: %s" % ("sí" if Sonido.musica_activa else "no"), func() -> void:
+			Sonido.cambiar_musica(not Sonido.musica_activa)
+			_opciones()],
+		["Sonidos: %s" % ("sí" if Sonido.efectos_activos else "no"), func() -> void:
+			Sonido.cambiar_efectos(not Sonido.efectos_activos)
+			_opciones()],
 		["Desbloquear todas las cartas (modo prueba)", func() -> void:
 			Juego.progreso.desbloquear_todo(Juego.catalogo)
 			Juego.guardar()
