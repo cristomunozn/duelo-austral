@@ -15,8 +15,8 @@ func _ready() -> void:
 
 	var logo := VBoxContainer.new()
 	logo.add_theme_constant_override("separation", -34)
-	logo.add_child(Estilo.titulo("DUELO", 104, Estilo.ACENTO))
-	logo.add_child(Estilo.titulo("AUSTRAL", 72, Estilo.COPIHUE))
+	logo.add_child(Estilo.titulo("CHILEAN", 96, Estilo.ACENTO))
+	logo.add_child(Estilo.titulo("TCG", 84, Estilo.COPIHUE))
 	raiz.add_child(logo)
 	raiz.add_child(Estilo.etiqueta("Leyendas, próceres y personajes de Chile", 23, Estilo.TEXTO_SUAVE, HORIZONTAL_ALIGNMENT_CENTER))
 	raiz.add_child(_abanico())

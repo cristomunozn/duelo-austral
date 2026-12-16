@@ -1,9 +1,9 @@
-# Duelo Austral
+# Chilean TCG
 
 Juego de cartas coleccionables para móvil con **leyendas, próceres y personajes populares de Chile**. Partidas rápidas contra la computadora en tres lugares de Chile, cartas con rarezas, sobres y armado de mazos. Hecho en **Godot 4** con **GDScript**.
 
 **Jugar en el navegador:** https://cristomunozn.github.io/duelo-austral/
-**APK para Android:** [duelo-austral.apk](https://cristomunozn.github.io/duelo-austral/duelo-austral.apk) (versión de prueba: Android pide permitir la instalación desde fuentes desconocidas)
+**APK para Android:** [chilean-tcg.apk](https://cristomunozn.github.io/duelo-austral/chilean-tcg.apk) (versión de prueba: Android pide permitir la instalación desde fuentes desconocidas)
 
 | Menú | Partida | Colección | Detalle de carta |
 |---|---|---|---|

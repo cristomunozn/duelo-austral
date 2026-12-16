@@ -97,13 +97,13 @@ jobs:
         run: |
           godot --headless --import
           mkdir -p build/android
-          godot --headless --export-debug "Android" build/android/duelo-austral.apk
-          test -f build/android/duelo-austral.apk
+          godot --headless --export-debug "Android" build/android/chilean-tcg.apk
+          test -f build/android/chilean-tcg.apk
           ls -la build/android
       - uses: actions/upload-artifact@v4
         with:
           name: apk
-          path: build/android/duelo-austral.apk
+          path: build/android/chilean-tcg.apk
 
   publicar:
     name: Publicar en GitHub Pages
