@@ -14,6 +14,11 @@ static func de_carta(def: CartaDef) -> Texture2D:
 	return _buscar("carta:" + def.id, CARPETA_CARTAS, def.id, def.imagen)
 
 
+## Logo para el reverso de las cartas (null si no está: se usa el diseño de respaldo).
+static func reverso() -> Texture2D:
+	return _buscar("reverso", "res://arte/", "reverso", "")
+
+
 static func de_lugar(def: LugarDef) -> Texture2D:
 	return _buscar("lugar:" + def.id, CARPETA_LUGARES, def.id, def.imagen)
 

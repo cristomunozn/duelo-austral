@@ -173,11 +173,30 @@ func _dibujar_arte_provisorio(arte: Rect2, colores: Array, fuente: Font) -> void
 	draw_string(fuente, Vector2(arte.position.x, base), texto, HORIZONTAL_ALIGNMENT_CENTER, arte.size.x, tam, Color(1, 1, 1, 0.85))
 
 
+## Color del fondo del logo (arte/reverso.jpg), para que se funda con la carta.
+const FONDO_REVERSO := Color("101e2b")
+
+
 func _dibujar_reverso(w: float, h: float, radio: float) -> void:
-	draw_style_box(Estilo.caja(Color("1c2233"), int(radio), int(maxf(2.0, w * 0.035)), Estilo.ACENTO.darkened(0.35)), Rect2(0, 0, w, h))
-	var dentro := Rect2(w * 0.12, h * 0.1, w * 0.76, h * 0.8)
-	draw_style_box(_contorno(Estilo.ACENTO.darkened(0.5), radio * 0.6, maxi(1, int(w * 0.015))), dentro)
+	var grosor := maxf(2.0, w * 0.035)
+	var logo := Arte.reverso()
+	var fondo := FONDO_REVERSO if logo else Color("1c2233")
+	draw_style_box(Estilo.caja(fondo, int(radio), int(grosor), Estilo.ACENTO.darkened(0.35)), Rect2(0, 0, w, h))
+	var dentro := Rect2(w * 0.08, w * 0.08, w * 0.84, h - w * 0.16)
+	draw_style_box(_contorno(Estilo.ACENTO.darkened(0.45), radio * 0.6, maxi(1, int(w * 0.012))), dentro)
 	var c := Vector2(w / 2, h / 2)
+	if logo:
+		# Rombos dorados arriba y abajo, y el logo centrado.
+		var g := w * 0.045
+		for y in [dentro.position.y + w * 0.1, dentro.end.y - w * 0.1]:
+			var p := Vector2(c.x, y)
+			draw_colored_polygon(PackedVector2Array([p + Vector2(0, -g), p + Vector2(g, 0), p + Vector2(0, g), p + Vector2(-g, 0)]),
+				Estilo.ACENTO.darkened(0.3))
+		var ts := logo.get_size()
+		var ancho := w * 0.8
+		var alto := ancho * ts.y / ts.x
+		draw_texture_rect(logo, Rect2(c.x - ancho / 2, c.y - alto / 2, ancho, alto), false)
+		return
 	var t := w * 0.2
 	var rombo := PackedVector2Array([c + Vector2(0, -t * 1.3), c + Vector2(t, 0), c + Vector2(0, t * 1.3), c + Vector2(-t, 0)])
 	draw_colored_polygon(rombo, Estilo.COPIHUE.darkened(0.2))
