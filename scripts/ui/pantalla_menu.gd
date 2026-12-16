@@ -25,7 +25,9 @@ func _ready() -> void:
 	var resumen := "%s lucas" % Estilo.lucas(pr.lucas)
 	if pr.partidas > 0:
 		resumen += "   ·   %d victorias en %d partidas" % [pr.victorias, pr.partidas]
-	raiz.add_child(Estilo.etiqueta(resumen, 22, Estilo.ACENTO, HORIZONTAL_ALIGNMENT_CENTER))
+	var etiqueta_lucas := Estilo.etiqueta(resumen, 22, Estilo.ACENTO, HORIZONTAL_ALIGNMENT_CENTER)
+	_truco_lucas(etiqueta_lucas)
+	raiz.add_child(etiqueta_lucas)
 
 	var jugar := Estilo.boton("Jugar", true)
 	jugar.custom_minimum_size.y = 84
@@ -78,6 +80,29 @@ func _abanico() -> Control:
 			var i: int = v.get_meta("i")
 			v.position = Vector2(caja.size.x / 2 - 95 + (i - 1) * 150, 30 + (0 if i == 1 else 18)))
 	return caja
+
+
+## Función oculta de la versión beta: tocar el contador de lucas 5 veces
+## seguidas (en menos de 2 segundos) regala 1.000 lucas.
+func _truco_lucas(etiqueta: Label) -> void:
+	const TOQUES := 5
+	const REGALO := 1000
+	var toques: Array[int] = []
+	etiqueta.mouse_filter = Control.MOUSE_FILTER_STOP
+	etiqueta.gui_input.connect(func(e: InputEvent) -> void:
+		if not (e is InputEventMouseButton and e.pressed and e.button_index == MOUSE_BUTTON_LEFT):
+			return
+		var ahora := Time.get_ticks_msec()
+		toques.append(ahora)
+		while toques.size() > 0 and ahora - toques[0] > 2000:
+			toques.pop_front()
+		if toques.size() < TOQUES:
+			return
+		toques.clear()
+		Juego.progreso.lucas += REGALO
+		Juego.guardar()
+		Dialogo.mostrar(self, "+%s lucas" % Estilo.lucas(REGALO), "Regalo de la versión beta. Ahora tienes %s lucas." % Estilo.lucas(Juego.progreso.lucas),
+			[["¡Gracias!", func() -> void: ir_a.emit("menu"), true]]))
 
 
 func _como_jugar() -> void:
