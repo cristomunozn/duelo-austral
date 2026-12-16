@@ -47,16 +47,16 @@
 		{"id": "hinchada", "nombre": "La Hinchada de la Roja", "categoria": "popular", "rareza": "legendaria", "costo": 6, "poder": 5, "habilidad": "aura_todos_aliados", "valor": 1, "frase": "¡Chi-chi-chi, le-le-le!"},
 
 		{"id": "neko_pirate", "nombre": "Neko Pirate", "categoria": "androide", "rareza": "comun", "costo": 1, "poder": 1, "habilidad": "robar", "valor": 1, "frase": ""},
-		{"id": "wason_king", "nombre": "Wason King", "categoria": "androide", "rareza": "comun", "costo": 2, "poder": 3, "habilidad": "ninguna", "valor": 0, "frase": ""},
-		{"id": "vendedor_de_lena", "nombre": "Vendedor de Leña", "categoria": "androide", "rareza": "comun", "costo": 4, "poder": 6, "habilidad": "ninguna", "valor": 0, "frase": ""},
-		{"id": "carlitos_run", "nombre": "Carlitos Run", "categoria": "androide", "rareza": "rara", "costo": 1, "poder": 1, "habilidad": "energia_extra", "valor": 1, "frase": ""},
-		{"id": "carlitos_vera", "nombre": "Carlitos Vera", "categoria": "androide", "rareza": "rara", "costo": 3, "poder": 3, "habilidad": "crecer_si_perdiendo", "valor": 3, "frase": ""},
-		{"id": "papi_micky", "nombre": "Papi Micky", "categoria": "androide", "rareza": "rara", "costo": 2, "poder": 1, "habilidad": "crecer_por_aliado", "valor": 2, "frase": ""},
-		{"id": "gotita_magistral", "nombre": "Gotita Magistral", "categoria": "androide", "rareza": "rara", "costo": 3, "poder": 2, "habilidad": "crecer_cada_turno", "valor": 1, "frase": ""},
-		{"id": "jb_the_voice", "nombre": "JB The Voice", "categoria": "androide", "rareza": "epica", "costo": 4, "poder": 3, "habilidad": "potenciar_todos_aliados", "valor": 1, "frase": ""},
-		{"id": "corxea", "nombre": "Corxea", "categoria": "androide", "rareza": "epica", "costo": 3, "poder": 2, "habilidad": "potenciar_categoria", "valor": 2, "frase": ""},
-		{"id": "flaitiano", "nombre": "Flaitiano", "categoria": "androide", "rareza": "epica", "costo": 4, "poder": 2, "habilidad": "crecer_por_rival", "valor": 3, "frase": ""},
-		{"id": "rene_puente", "nombre": "René Puente", "categoria": "androide", "rareza": "legendaria", "costo": 5, "poder": 5, "habilidad": "aura_categoria", "valor": 2, "frase": ""},
-		{"id": "lad_cobra", "nombre": "Lad Cobra", "categoria": "androide", "rareza": "legendaria", "costo": 5, "poder": 6, "habilidad": "debilitar_rival_mas_fuerte", "valor": 4, "frase": ""}
+		{"id": "wason_king", "nombre": "Wason King", "categoria": "androide", "rareza": "comun", "costo": 2, "poder": 3, "habilidad": "ninguna", "valor": 0, "frase": "vo wason, de verdad te encontrai bonito?, ...Si"},
+		{"id": "vendedor_de_lena", "nombre": "Vendedor de Leña", "categoria": "androide", "rareza": "comun", "costo": 4, "poder": 6, "habilidad": "ninguna", "valor": 0, "frase": "Silvido de la muerte activao, *sonido silvido*"},
+		{"id": "carlitos_run", "nombre": "Carlitos Run", "categoria": "androide", "rareza": "rara", "costo": 1, "poder": 1, "habilidad": "energia_extra", "valor": 1, "frase": "Quiero mi cocacolita RUUN!"},
+		{"id": "carlitos_vera", "nombre": "Carlitos Vera", "categoria": "androide", "rareza": "rara", "costo": 3, "poder": 3, "habilidad": "crecer_si_perdiendo", "valor": 3, "frase": "cuidate bb, mmmmmm   mmmmmmmmm!"},
+		{"id": "papi_micky", "nombre": "Papi Micky", "categoria": "androide", "rareza": "rara", "costo": 2, "poder": 1, "habilidad": "crecer_por_aliado", "valor": 2, "frase": "PAAAA!"},
+		{"id": "gotita_magistral", "nombre": "Gotita Magistral", "categoria": "androide", "rareza": "rara", "costo": 3, "poder": 2, "habilidad": "crecer_cada_turno", "valor": 1, "frase": "Nadie le roba la calma a mi compare, puro farmeando aura aprosimao"},
+		{"id": "jb_the_voice", "nombre": "JB The Voice", "categoria": "androide", "rareza": "epica", "costo": 4, "poder": 3, "habilidad": "potenciar_todos_aliados", "valor": 1, "frase": "Oe jeni de boy"},
+		{"id": "corxea", "nombre": "Corxea", "categoria": "androide", "rareza": "epica", "costo": 3, "poder": 2, "habilidad": "potenciar_categoria", "valor": 2, "frase": "SUSPENSION PERMANENTEEEE!"},
+		{"id": "flaitiano", "nombre": "Flaitiano", "categoria": "androide", "rareza": "epica", "costo": 4, "poder": 2, "habilidad": "crecer_por_rival", "valor": 3, "frase": "Junten lu pero sin hablar como cantante"},
+		{"id": "rene_puente", "nombre": "René Puente", "categoria": "androide", "rareza": "legendaria", "costo": 5, "poder": 5, "habilidad": "aura_categoria", "valor": 2, "frase": "QUERI TOOO"},
+		{"id": "lad_cobra", "nombre": "Lad Cobra", "categoria": "androide", "rareza": "legendaria", "costo": 5, "poder": 6, "habilidad": "debilitar_rival_mas_fuerte", "valor": 4, "frase": "Androide supremo, se cuenta que realmente no murio y esta protegiendo la sagrada linea del tiempo"}
 	]
 }
