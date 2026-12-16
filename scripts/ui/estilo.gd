@@ -26,6 +26,7 @@ const COLOR_CATEGORIA := {
 	"mito": [Color("2a8a8f"), Color("0d2f3a")],
 	"historico": [Color("a5453f"), Color("3b1519")],
 	"popular": [Color("c98a2e"), Color("47290c")],
+	"androide": [Color("6d7fa8"), Color("1b2236")],
 }
 
 

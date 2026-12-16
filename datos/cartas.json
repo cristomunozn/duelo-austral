@@ -2,7 +2,7 @@
 	"_ayuda": [
 		"Para agregar un personaje: copia un bloque { ... } de la lista, pégalo al final (separado por una coma) y cambia sus datos.",
 		"id: único, en minúsculas y con _ (ej: el_trauco). La imagen se busca sola en arte/cartas/<id>.png, .jpg o .webp.",
-		"categoria: mito | historico | popular    rareza: comun | rara | epica | legendaria",
+		"categoria: mito | historico | popular | androide    rareza: comun | rara | epica | legendaria",
 		"costo: 1 a 6    poder: 0 a 30    habilidad + valor: ver la lista en COMO_AGREGAR_CARTAS.md (usa \"ninguna\" para una carta sin habilidad).",
 		"Opcionales: frase (texto de ambientación), imagen (otra ruta), texto (reemplaza el texto automático de la habilidad)."
 	],
@@ -44,6 +44,19 @@
 		{"id": "abuelo_de_la_once", "nombre": "El Abuelo de la Once", "categoria": "popular", "rareza": "epica", "costo": 3, "poder": 2, "habilidad": "fuerte_si_lleno", "valor": 6, "frase": "Pan amasado, té y la mesa llena: así se arma la once."},
 		{"id": "minero", "nombre": "El Minero del Cobre", "categoria": "popular", "rareza": "epica", "costo": 5, "poder": 5, "habilidad": "crecer_si_sola", "valor": 4, "frase": "Trabaja donde nadie más se atreve a bajar."},
 		{"id": "huaso", "nombre": "El Huaso", "categoria": "popular", "rareza": "legendaria", "costo": 5, "poder": 4, "habilidad": "potenciar_todos_aliados", "valor": 1, "frase": "Chupalla, manta y espuelas: no hay rodeo sin él."},
-		{"id": "hinchada", "nombre": "La Hinchada de la Roja", "categoria": "popular", "rareza": "legendaria", "costo": 6, "poder": 5, "habilidad": "aura_todos_aliados", "valor": 1, "frase": "¡Chi-chi-chi, le-le-le!"}
+		{"id": "hinchada", "nombre": "La Hinchada de la Roja", "categoria": "popular", "rareza": "legendaria", "costo": 6, "poder": 5, "habilidad": "aura_todos_aliados", "valor": 1, "frase": "¡Chi-chi-chi, le-le-le!"},
+
+		{"id": "neko_pirate", "nombre": "Neko Pirate", "categoria": "androide", "rareza": "comun", "costo": 1, "poder": 1, "habilidad": "robar", "valor": 1, "frase": ""},
+		{"id": "wason_king", "nombre": "Wason King", "categoria": "androide", "rareza": "comun", "costo": 2, "poder": 3, "habilidad": "ninguna", "valor": 0, "frase": ""},
+		{"id": "vendedor_de_lena", "nombre": "Vendedor de Leña", "categoria": "androide", "rareza": "comun", "costo": 4, "poder": 6, "habilidad": "ninguna", "valor": 0, "frase": ""},
+		{"id": "carlitos_run", "nombre": "Carlitos Run", "categoria": "androide", "rareza": "rara", "costo": 1, "poder": 1, "habilidad": "energia_extra", "valor": 1, "frase": ""},
+		{"id": "carlitos_vera", "nombre": "Carlitos Vera", "categoria": "androide", "rareza": "rara", "costo": 3, "poder": 3, "habilidad": "crecer_si_perdiendo", "valor": 3, "frase": ""},
+		{"id": "papi_micky", "nombre": "Papi Micky", "categoria": "androide", "rareza": "rara", "costo": 2, "poder": 1, "habilidad": "crecer_por_aliado", "valor": 2, "frase": ""},
+		{"id": "gotita_magistral", "nombre": "Gotita Magistral", "categoria": "androide", "rareza": "rara", "costo": 3, "poder": 2, "habilidad": "crecer_cada_turno", "valor": 1, "frase": ""},
+		{"id": "jb_the_voice", "nombre": "JB The Voice", "categoria": "androide", "rareza": "epica", "costo": 4, "poder": 3, "habilidad": "potenciar_todos_aliados", "valor": 1, "frase": ""},
+		{"id": "corxea", "nombre": "Corxea", "categoria": "androide", "rareza": "epica", "costo": 3, "poder": 2, "habilidad": "potenciar_categoria", "valor": 2, "frase": ""},
+		{"id": "flaitiano", "nombre": "Flaitiano", "categoria": "androide", "rareza": "epica", "costo": 4, "poder": 2, "habilidad": "crecer_por_rival", "valor": 3, "frase": ""},
+		{"id": "rene_puente", "nombre": "René Puente", "categoria": "androide", "rareza": "legendaria", "costo": 5, "poder": 5, "habilidad": "aura_categoria", "valor": 2, "frase": ""},
+		{"id": "lad_cobra", "nombre": "Lad Cobra", "categoria": "androide", "rareza": "legendaria", "costo": 5, "poder": 6, "habilidad": "debilitar_rival_mas_fuerte", "valor": 4, "frase": ""}
 	]
 }

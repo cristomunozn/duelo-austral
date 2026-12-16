@@ -21,7 +21,7 @@ Juego de cartas coleccionables para móvil con **leyendas, próceres y personaje
 
 ## Contenido
 
-- **36 cartas** en 3 categorías: Mitos (Trauco, Pincoya, Caleuche…), Históricos (Lautaro, Javiera Carrera, Gabriela Mistral…) y Populares (El Huaso, La Tía del Completo, El Micrero…).
+- **48 cartas** en 4 categorías: Mitos (Trauco, Pincoya, Caleuche…), Históricos (Lautaro, Javiera Carrera, Gabriela Mistral…), Populares (El Huaso, La Tía del Completo, El Micrero…) y Androides (René Puente, Lad Cobra, JB The Voice…).
 - **4 rarezas**: Común, Rara, Épica y Legendaria.
 - **18 habilidades** (al revelar, constantes y de fin de turno) y **15 lugares** con 12 efectos distintos.
 - Rival con **IA** que prueba combinaciones de cartas y zonas simulando la jugada.

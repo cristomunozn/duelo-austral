@@ -22,7 +22,7 @@ Abre el juego y ve a **Colección**: la carta nueva aparece ahí. Para usarla en
 |---|---|---|
 | `id` | Sí | Único, en minúsculas, con números y `_` (sin espacios ni tildes): `el_trauco`, `abuela_2` |
 | `nombre` | Sí | Como se ve en la carta: `"El Trauco"` |
-| `categoria` | Sí | `mito`, `historico` o `popular` |
+| `categoria` | Sí | `mito`, `historico`, `popular` o `androide` |
 | `rareza` | Sí | `comun`, `rara`, `epica` o `legendaria` |
 | `costo` | Sí | Energía necesaria para jugarla, de 1 a 6 |
 | `poder` | Sí | Poder base, de 0 a 30 |

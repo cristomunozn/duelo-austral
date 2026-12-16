@@ -11,8 +11,8 @@ const CAPACIDAD_ZONA := 4
 const TAMANO_MAZO := 12
 const COSTO_MAXIMO := 6
 
-const CATEGORIAS := ["mito", "historico", "popular"]
-const NOMBRE_CATEGORIA := {"mito": "Mito", "historico": "Histórico", "popular": "Popular"}
+const CATEGORIAS := ["mito", "historico", "popular", "androide"]
+const NOMBRE_CATEGORIA := {"mito": "Mito", "historico": "Histórico", "popular": "Popular", "androide": "Androide"}
 
 const RAREZAS := ["comun", "rara", "epica", "legendaria"]
 const NOMBRE_RAREZA := {"comun": "Común", "rara": "Rara", "epica": "Épica", "legendaria": "Legendaria"}

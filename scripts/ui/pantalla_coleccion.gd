@@ -2,7 +2,7 @@ class_name PantallaColeccion
 extends Pantalla
 ## Todas las cartas del juego: las que tienes en color y las que faltan oscurecidas.
 
-const FILTROS := [["Todas", ""], ["Mitos", "mito"], ["Históricos", "historico"], ["Populares", "popular"]]
+const FILTROS := [["Todas", ""], ["Mitos", "mito"], ["Históricos", "historico"], ["Populares", "popular"], ["Androides", "androide"]]
 const ORDEN_RAREZA := {"comun": 0, "rara": 1, "epica": 2, "legendaria": 3}
 
 var _grilla := GridContainer.new()

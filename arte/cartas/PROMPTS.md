@@ -20,6 +20,7 @@ Cada prompt está **completo**: ya incluye el estilo común. Así sirve igual si
 - **Mito**: noche chilota, azules profundos, verdes musgo, niebla y luz de luna.
 - **Histórico**: tonos cálidos tipo óleo antiguo, ocres, dorados y rojos apagados.
 - **Popular**: colores alegres y saturados, luz de día, ambiente urbano o campestre chileno.
+- **Androide**: Chile futurista, azules acero, cromo plateado y luces de neón cian y magenta.
 
 ## Checklist
 
@@ -28,6 +29,8 @@ Cada prompt está **completo**: ya incluye el estilo común. Así sirve igual si
 **Históricos:** [ ] janequeo · [ ] galvarino · [ ] manuel_rodriguez · [ ] paula_jaraquemada · [ ] javiera_carrera · [ ] jose_miguel_carrera · [ ] arturo_prat · [ ] gabriela_mistral · [ ] violeta_parra · [ ] caupolican · [ ] lautaro · [ ] bernardo_ohiggins
 
 **Populares:** [ ] el_lolo · [ ] organillero · [ ] tia_del_completo · [ ] micrero · [ ] payador · [ ] maestro_chasquilla · [ ] cuequera · [ ] bombero · [ ] abuelo_de_la_once · [ ] minero · [ ] huaso · [ ] hinchada
+
+**Androides:** [ ] neko_pirate · [ ] wason_king · [ ] vendedor_de_lena · [ ] carlitos_run · [ ] carlitos_vera · [ ] papi_micky · [ ] gotita_magistral · [ ] jb_the_voice · [ ] corxea · [ ] flaitiano · [ ] rene_puente · [ ] lad_cobra
 
 ---
 
@@ -219,4 +222,68 @@ Ilustración para carta coleccionable, pintura digital semi-realista con trazos 
 ### La Hinchada de la Roja → `hinchada.png`
 ```
 Ilustración para carta coleccionable, pintura digital semi-realista con trazos visibles, iluminación dramática, colores ricos. Formato cuadrado 1:1. Sujeto centrado en la mitad superior de la imagen. Sin texto, sin letras, sin marco ni bordes, sin escudos ni logos de marcas. Paleta alegre y saturada, predominio de rojo, con resplandor dorado épico. Tema: "La Hinchada de la Roja", multitud de hinchas chilenos de fútbol celebrando eufóricos en un estadio: camisetas rojas lisas, banderas de Chile ondeando, bufandas, papel picado en el aire y bengalas de humo rojo. En primer plano, un hincha gritando con los brazos en alto. Luces del estadio de noche.
+```
+
+---
+
+# Androides
+
+### Neko Pirate → `neko_pirate.jpg`
+```
+Ilustración para carta coleccionable, pintura digital semi-realista con trazos visibles, iluminación dramática, colores ricos. Formato cuadrado 1:1. Sujeto centrado, rostro en la mitad superior de la imagen. Fondo simple y algo difuso. Sin texto, sin letras, sin marco ni bordes, sin logos de marcas. Paleta futurista: azules acero, cromo plateado y luces de neón cian y magenta. El personaje es un androide (robot humanoide) original, de diseño propio, sin parecido con ninguna persona real. Tema: "Neko Pirate", un pequeño androide con forma de gato, de orejas puntiagudas metálicas y cola articulada, con sombrero de pirata, parche en un ojo y el otro ojo brillando en cian. Sostiene un mapa del tesoro holográfico. Fondo: muelle de Valparaíso futurista de noche, con grúas y luces de neón reflejadas en el mar. Tono simpático y travieso.
+```
+
+### Wason King → `wason_king.jpg`
+```
+Ilustración para carta coleccionable, pintura digital semi-realista con trazos visibles, iluminación dramática, colores ricos. Formato cuadrado 1:1. Sujeto centrado, rostro en la mitad superior de la imagen. Fondo simple y algo difuso. Sin texto, sin letras, sin marco ni bordes, sin logos de marcas. Paleta futurista: azules acero, cromo plateado y luces de neón cian y magenta. El personaje es un androide (robot humanoide) original, de diseño propio, sin parecido con ninguna persona real. Tema: "Wason King", androide bromista con corona metálica algo torcida, sonrisa pícara pintada en su máscara de cromo y una capa corta de bufón con cascabeles. Hace malabares con tres esferas de luz. Fondo: escenario de un circo futurista con luces de colores. Tono divertido, apto para todo público. Que no se parezca a ningún personaje de cómic conocido: nada de pelo verde ni traje morado.
+```
+
+### Vendedor de Leña → `vendedor_de_lena.jpg`
+```
+Ilustración para carta coleccionable, pintura digital semi-realista con trazos visibles, iluminación dramática, colores ricos. Formato cuadrado 1:1. Sujeto centrado, rostro en la mitad superior de la imagen. Fondo simple y algo difuso. Sin texto, sin letras, sin marco ni bordes, sin logos de marcas. Paleta futurista: azules acero, cromo plateado y luces de neón cian y magenta. El personaje es un androide (robot humanoide) original, de diseño propio, sin parecido con ninguna persona real. Tema: "El Vendedor de Leña", androide rústico y robusto del sur de Chile, de placas metálicas algo oxidadas, con gorro de lana y manta encima, cargando al hombro un gran atado de leña. A su lado, una carretilla de madera llena de troncos. Fondo: camino rural lluvioso del sur, con bosque nativo y casas con humo saliendo de las chimeneas. Ambiente cálido y humilde.
+```
+
+### Carlitos Run → `carlitos_run.jpg`
+```
+Ilustración para carta coleccionable, pintura digital semi-realista con trazos visibles, iluminación dramática, colores ricos. Formato cuadrado 1:1. Sujeto centrado, rostro en la mitad superior de la imagen. Fondo simple y algo difuso. Sin texto, sin letras, sin marco ni bordes, sin logos de marcas. Paleta futurista: azules acero, cromo plateado y luces de neón cian y magenta. El personaje es un androide (robot humanoide) original, de diseño propio, sin parecido con ninguna persona real. Tema: "Carlitos Run", androide atlético y delgado, diseñado para correr, en plena carrera con estelas de luz cian saliendo de sus piernas y zapatillas mecánicas. Expresión entusiasta. Fondo: avenida de Santiago futurista con la cordillera al fondo, difuminada por la velocidad.
+```
+
+### Carlitos Vera → `carlitos_vera.jpg`
+```
+Ilustración para carta coleccionable, pintura digital semi-realista con trazos visibles, iluminación dramática, colores ricos. Formato cuadrado 1:1. Sujeto centrado, rostro en la mitad superior de la imagen. Fondo simple y algo difuso. Sin texto, sin letras, sin marco ni bordes, sin logos de marcas. Paleta futurista: azules acero, cromo plateado y luces de neón cian y magenta. El personaje es un androide (robot humanoide) original, de diseño propio, sin parecido con ninguna persona real. Tema: "Carlitos Vera", androide luchador de armadura abollada y con rayones de batalla, poniéndose de pie con mirada decidida y los puños cerrados, con chispas saliendo de una hombrera dañada. Un núcleo de energía brilla fuerte en su pecho. Fondo: arena de combate futurista con humo y luces. Transmite que nunca se rinde.
+```
+
+### Papi Micky → `papi_micky.jpg`
+```
+Ilustración para carta coleccionable, pintura digital semi-realista con trazos visibles, iluminación dramática, colores ricos. Formato cuadrado 1:1. Sujeto centrado, rostro en la mitad superior de la imagen. Fondo simple y algo difuso. Sin texto, sin letras, sin marco ni bordes, sin logos de marcas. Paleta futurista: azules acero, cromo plateado y luces de neón cian y magenta. El personaje es un androide (robot humanoide) original, de diseño propio, sin parecido con ninguna persona real. Tema: "Papi Micky", androide carismático y bonachón con lentes de sol de neón, chaqueta brillante y una gran sonrisa, abrazando por los hombros a otros androides pequeños y difusos que lo rodean. Ambiente de fiesta: luces de colores y confeti. Tono alegre.
+```
+
+### Gotita Magistral → `gotita_magistral.jpg`
+```
+Ilustración para carta coleccionable, pintura digital semi-realista con trazos visibles, iluminación dramática, colores ricos. Formato cuadrado 1:1. Sujeto centrado, rostro en la mitad superior de la imagen. Fondo simple y algo difuso. Sin texto, sin letras, sin marco ni bordes, sin logos de marcas. Paleta futurista: azules acero, cromo plateado y luces de neón cian y magenta. El personaje es un androide (robot humanoide) original, de diseño propio, sin parecido con ninguna persona real. Tema: "Gotita Magistral", androide pequeño y elegante con forma de gota, hecho de metal líquido plateado que refleja las luces, con una batuta de director de orquesta en la mano y pequeñas gotas flotando a su alrededor. Expresión serena y segura. Fondo: auditorio futurista iluminado en azul.
+```
+
+### JB The Voice → `jb_the_voice.jpg`
+```
+Ilustración para carta coleccionable, pintura digital semi-realista con trazos visibles, iluminación dramática, colores ricos. Formato cuadrado 1:1. Sujeto centrado, rostro en la mitad superior de la imagen. Fondo simple y algo difuso. Sin texto, sin letras, sin marco ni bordes, sin logos de marcas. Paleta futurista: azules acero, cromo plateado y luces de neón cian y magenta. El personaje es un androide (robot humanoide) original, de diseño propio, sin parecido con ninguna persona real. Tema: "JB The Voice", androide cantante en pleno concierto, con un micrófono antiguo plateado, cantando con potencia. Ondas de sonido visibles en forma de anillos de luz cian salen de su boca. Fondo: escenario grande con focos y público difuso agitando luces. Ambiente épico.
+```
+
+### Corxea → `corxea.jpg`
+```
+Ilustración para carta coleccionable, pintura digital semi-realista con trazos visibles, iluminación dramática, colores ricos. Formato cuadrado 1:1. Sujeto centrado, rostro en la mitad superior de la imagen. Fondo simple y algo difuso. Sin texto, sin letras, sin marco ni bordes, sin logos de marcas. Paleta futurista: azules acero, cromo plateado y luces de neón cian y magenta. El personaje es un androide (robot humanoide) original, de diseño propio, sin parecido con ninguna persona real. Tema: "Corxea", androide músico y DJ, con audífonos integrados en la cabeza y paneles en el pecho que se iluminan al ritmo. Notas musicales holográficas (corcheas) flotan a su alrededor mientras manipula una consola de luces. Fondo: club futurista con láseres magenta y cian.
+```
+
+### Flaitiano → `flaitiano.jpg`
+```
+Ilustración para carta coleccionable, pintura digital semi-realista con trazos visibles, iluminación dramática, colores ricos. Formato cuadrado 1:1. Sujeto centrado, rostro en la mitad superior de la imagen. Fondo simple y algo difuso. Sin texto, sin letras, sin marco ni bordes, sin logos de marcas. Paleta futurista: azules acero, cromo plateado y luces de neón cian y magenta. El personaje es un androide (robot humanoide) original, de diseño propio, sin parecido con ninguna persona real. Tema: "Flaitiano", androide con estilo urbano callejero chileno: jockey puesto de lado, buzo deportivo brillante, cadena dorada y postura segura y desafiante con media sonrisa. Fondo: pasaje de una población de Santiago futurista, con murales de colores sin letras y luces de neón. Tono simpático y respetuoso, sin caricatura ofensiva ni armas.
+```
+
+### René Puente → `rene_puente.jpg`
+```
+Ilustración para carta coleccionable, pintura digital semi-realista con trazos visibles, iluminación dramática, colores ricos. Formato cuadrado 1:1. Sujeto centrado, rostro en la mitad superior de la imagen. Fondo simple y algo difuso. Sin texto, sin letras, sin marco ni bordes, sin logos de marcas. Paleta futurista: azules acero, cromo plateado y luces de neón cian y magenta. El personaje es un androide (robot humanoide) original, de diseño propio, sin parecido con ninguna persona real. Tema: "René Puente", androide líder legendario, alto e imponente, de cromo pulido con detalles dorados y una capa larga, de pie con los brazos cruzados sobre un gran puente futurista iluminado. Sus ojos brillan en cian. Fondo: skyline de Santiago futurista de noche con la cordillera nevada. Ambiente épico, con resplandor dorado.
+```
+
+### Lad Cobra → `lad_cobra.jpg`
+```
+Ilustración para carta coleccionable, pintura digital semi-realista con trazos visibles, iluminación dramática, colores ricos. Formato cuadrado 1:1. Sujeto centrado, rostro en la mitad superior de la imagen. Fondo simple y algo difuso. Sin texto, sin letras, sin marco ni bordes, sin logos de marcas. Paleta futurista: azules acero, cromo plateado y luces de neón cian y magenta. El personaje es un androide (robot humanoide) original, de diseño propio, sin parecido con ninguna persona real. Tema: "Lad Cobra", androide guerrero legendario con armadura inspirada en una cobra: placas que se abren detrás de su cabeza como la capucha de una cobra, escamas metálicas verdes y doradas, ojos de serpiente brillantes y una postura lista para atacar. Fondo: templo futurista en ruinas con humo y luces verdes. Ambiente intimidante pero apto para todo público, sin sangre.
 ```
