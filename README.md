@@ -17,7 +17,7 @@ Juego de cartas coleccionables para móvil con **leyendas, próceres y personaje
 - En cada turno tienes tanta **energía** como el número del turno. Juegas cartas boca abajo mientras te alcance.
 - Al terminar el turno se revelan las cartas: **primero las de quien va ganando**, así que el orden importa.
 - Gana quien tenga más poder en **2 de los 3 lugares**; si empatan, quien sume más poder total.
-- Cada partida da **lucas** para abrir **sobres** de 4 cartas (la última siempre Rara o mejor). Las repetidas se cambian por lucas.
+- Cada partida da **lucas** para abrir **sobres**: el Sobre de Leyendas (100 lucas, 4 cartas, la última Rara o mejor) o el Sobre Dorado (250 lucas, 5 cartas, la última Épica o mejor). Las repetidas se cambian por lucas.
 
 ## Contenido
 
@@ -57,7 +57,7 @@ La lógica del juego (`scripts/nucleo/`) no depende de nodos ni de la interfaz: 
 godot --headless --path . -s res://tests/ejecutar_tests.gd
 ```
 
-25 tests: reglas de cada habilidad y lugar, validación de los datos, probabilidades de los sobres, guardado del progreso y 140 partidas simuladas (incluye que la IA le gane a un jugador que juega al azar en al menos el 75 % de las partidas).
+27 tests: reglas de cada habilidad y lugar, validación de los datos, probabilidades de los sobres, guardado del progreso y 140 partidas simuladas (incluye que la IA le gane a un jugador que juega al azar en al menos el 75 % de las partidas).
 
 La CI además juega una partida completa **usando la interfaz** (seleccionar carta, tocar zona, terminar turno, pantalla de resultado), sin ventana:
 

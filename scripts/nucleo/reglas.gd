@@ -18,12 +18,16 @@ const RAREZAS := ["comun", "rara", "epica", "legendaria"]
 const NOMBRE_RAREZA := {"comun": "Común", "rara": "Rara", "epica": "Épica", "legendaria": "Legendaria"}
 
 # --- Sobres y economía ---------------------------------------------------------
-const PRECIO_SOBRE := 100
-const CARTAS_POR_SOBRE := 4
 const LUCAS_INICIALES := 300
-## Probabilidad (en %) de cada rareza por carta. La última carta del sobre es
-## siempre Rara o mejor.
-const PROBABILIDAD_SOBRE := {"comun": 60, "rara": 28, "epica": 9, "legendaria": 3}
+## Sobres de la tienda, en el orden en que se muestran. "probabilidad": % de
+## cada rareza por carta; "minimo_ultima": rareza mínima de la última carta.
+const SOBRES := {
+	"leyendas": {"nombre": "Sobre de Leyendas", "precio": 100, "cartas": 4, "minimo_ultima": "rara",
+		"probabilidad": {"comun": 60, "rara": 28, "epica": 9, "legendaria": 3}},
+	"dorado": {"nombre": "Sobre Dorado", "precio": 250, "cartas": 5, "minimo_ultima": "epica",
+		"probabilidad": {"comun": 45, "rara": 33, "epica": 16, "legendaria": 6}},
+}
+const SOBRE_BASICO := "leyendas"
 ## Lucas que devuelve una carta repetida.
 const LUCAS_POR_REPETIDA := {"comun": 5, "rara": 15, "epica": 40, "legendaria": 100}
 const PREMIO := {"victoria": 50, "empate": 25, "derrota": 15}

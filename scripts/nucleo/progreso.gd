@@ -126,12 +126,13 @@ func registrar_resultado(ganador: int) -> int:
 
 
 ## Abre un sobre si alcanzan las lucas. Devuelve [] si no alcanza.
-func abrir_sobre(cat: Catalogo, rng: RandomNumberGenerator) -> Array:
-	if lucas < Reglas.PRECIO_SOBRE:
+func abrir_sobre(cat: Catalogo, rng: RandomNumberGenerator, tipo := Reglas.SOBRE_BASICO) -> Array:
+	var precio: int = Reglas.SOBRES[tipo]["precio"]
+	if lucas < precio:
 		return []
-	lucas -= Reglas.PRECIO_SOBRE
+	lucas -= precio
 	sobres_abiertos += 1
-	var cartas := Sobres.abrir(cat, coleccion, rng)
+	var cartas := Sobres.abrir(cat, coleccion, rng, tipo)
 	for r in cartas:
 		var def: CartaDef = r["carta"]
 		coleccion[def.id] = true

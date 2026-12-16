@@ -1,16 +1,19 @@
 class_name Sobres
 extends RefCounted
-## Apertura de sobres: rareza al azar según Reglas.PROBABILIDAD_SOBRE y la
-## última carta garantizada Rara o mejor. Las repetidas se cambian por lucas.
+## Apertura de sobres: rareza al azar según las probabilidades de cada tipo de
+## sobre (Reglas.SOBRES) y la última carta con una rareza mínima garantizada.
+## Las repetidas se cambian por lucas.
 
 
 ## Devuelve una lista de {"carta": CartaDef, "nueva": bool, "lucas": int}.
-static func abrir(cat: Catalogo, coleccion: Dictionary, rng: RandomNumberGenerator) -> Array:
+static func abrir(cat: Catalogo, coleccion: Dictionary, rng: RandomNumberGenerator, tipo := Reglas.SOBRE_BASICO) -> Array:
+	var sobre: Dictionary = Reglas.SOBRES[tipo]
+	var cantidad: int = sobre["cartas"]
 	var resultado: Array = []
 	var vistas := {}
-	for i in Reglas.CARTAS_POR_SOBRE:
-		var garantizada := i == Reglas.CARTAS_POR_SOBRE - 1
-		var rareza := rareza_al_azar(rng, garantizada)
+	for i in cantidad:
+		var minimo: String = sobre["minimo_ultima"] if i == cantidad - 1 else "comun"
+		var rareza := rareza_al_azar(rng, sobre["probabilidad"], minimo)
 		var def := _elegir(cat, rareza, coleccion, vistas, rng)
 		var nueva := not coleccion.has(def.id) and not vistas.has(def.id)
 		vistas[def.id] = true
@@ -22,16 +25,15 @@ static func abrir(cat: Catalogo, coleccion: Dictionary, rng: RandomNumberGenerat
 	return resultado
 
 
-static func rareza_al_azar(rng: RandomNumberGenerator, minimo_rara := false) -> String:
-	var opciones: Array = Reglas.RAREZAS.duplicate()
-	if minimo_rara:
-		opciones.erase("comun")
+## Rareza al azar según «probabilidad», sin bajar de «minimo».
+static func rareza_al_azar(rng: RandomNumberGenerator, probabilidad: Dictionary, minimo := "comun") -> String:
+	var opciones: Array = Reglas.RAREZAS.slice(Reglas.RAREZAS.find(minimo))
 	var total := 0
 	for r in opciones:
-		total += Reglas.PROBABILIDAD_SOBRE[r]
+		total += probabilidad[r]
 	var tiro := rng.randi_range(1, total)
 	for r in opciones:
-		tiro -= Reglas.PROBABILIDAD_SOBRE[r]
+		tiro -= probabilidad[r]
 		if tiro <= 0:
 			return r
 	return opciones[-1]
