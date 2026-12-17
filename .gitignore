@@ -11,3 +11,7 @@ export_credentials.cfg
 
 .DS_Store
 .vscode/
+
+# Notas de trabajo locales
+arte/**/LEEME.md
+arte/**/PROMPTS.md
